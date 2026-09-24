@@ -1,0 +1,8 @@
+# Installers are attached to GitHub Releases, never committed to the repository.
+*.dmg
+*.msi
+*.exe
+*.pkg
+*.zip
+
+.DS_Store
