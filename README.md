@@ -8,7 +8,8 @@ lectionary and sermon slides — searched and projected from one screen.
 
 | | |
 |---|---|
-| **macOS** | Download the `.dmg` · macOS 11 Big Sur or later |
+| **Mac with Apple Silicon** (M1 or later) | Download `MethodistNdwomDesktop-<version>.dmg` |
+| **Mac with Intel** | Download `MethodistNdwomDesktop-<version>-intel.dmg` |
 | **Windows** | Download the `.msi` · Windows 10 or 11, 64-bit |
 
 No separate Java installation is needed. Everything the software uses is inside
@@ -18,11 +19,14 @@ the installer.
 
 ### macOS
 
-1. Open the `.dmg` and drag **Methodist Ndwom** to Applications
-2. The first time only: **right-click the app and choose Open**, then confirm
+Not sure which Mac you have? Apple menu → **About This Mac**: "Chip: Apple M…"
+means Apple Silicon; "Processor: … Intel …" means Intel.
 
-That first step is needed because the app is not yet code-signed. Double-clicking
-normally will show a warning instead of opening it.
+1. Open the `.dmg` and drag **Methodist Ndwom** to Applications
+2. Open it from Applications. The first time, macOS asks whether to open an app
+   downloaded from the internet — choose **Open**
+
+The app is signed and checked by Apple, so no other step is needed.
 
 ### Windows
 
@@ -30,7 +34,7 @@ normally will show a warning instead of opening it.
 2. If a blue "Windows protected your PC" box appears, choose **More info**, then
    **Run anyway**
 
-Same reason: the installer is not yet signed.
+That box appears because the Windows installer is not yet code-signed.
 
 ## Your licence key
 
