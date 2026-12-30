@@ -4,13 +4,15 @@ Projection software for Methodist churches: the Methodist Hymn Book, the Fante
 Ndwom, the Christian Asore Ndwom, the full Bible, creeds, canticles, the
 lectionary and sermon slides — searched and projected from one screen.
 
-**[Download the latest version](../../releases/latest)**
+**[Download the latest version](../../releases/latest)** · **[Step-by-step guide and video](https://codelyticalhub.com/methodist-ndwom-projection)**
+
+On the release page, open **Assets** and pick the file for your computer:
 
 | | |
 |---|---|
-| **Mac with Apple Silicon** (M1 or later) | Download `MethodistNdwomDesktop-<version>.dmg` |
-| **Mac with Intel** | Download `MethodistNdwomDesktop-<version>-intel.dmg` |
-| **Windows** | Download the `.msi` · Windows 10 or 11, 64-bit |
+| **Mac with Apple Silicon** (M1 or later) | The `.dmg` without "intel", e.g. `MethodistNdwomDesktop-1.0.0.dmg` |
+| **Mac with Intel** | The `-intel.dmg`, e.g. `MethodistNdwomDesktop-1.0.0-intel.dmg` |
+| **Windows** | The `.msi`, e.g. `MethodistNdwomDesktop-1.0.0.msi` · Windows 10 or 11, 64-bit |
 
 No separate Java installation is needed. Everything the software uses is inside
 the installer.
@@ -35,6 +37,12 @@ The app is signed and checked by Apple, so no other step is needed.
    **Run anyway**
 
 That box appears because the Windows installer is not yet code-signed.
+
+### Updating to a new version
+
+Download the new installer and install it over the old one, the same way. Your
+licence, settings and saved services are kept, so it does not ask for the key
+again.
 
 ## Your licence key
 
